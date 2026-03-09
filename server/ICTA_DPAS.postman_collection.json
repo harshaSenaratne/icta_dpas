@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "34708b37-7d5a-4226-acb8-9cc7b49f16f9",
+    "name": "ICTA_DPAS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "8036459",
+    "_collection_link": "https://go.postman.co/collection/8036459-34708b37-7d5a-4226-acb8-9cc7b49f16f9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Submit Permit Application",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Get Permit Application",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Update Permit Application",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "List Permits",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
